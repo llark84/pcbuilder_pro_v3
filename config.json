@@ -1,0 +1,55 @@
+{
+  "affiliate": {
+    "amazon": {
+      "search_pattern": "https://www.amazon.com/s?k={SEARCH_TERM}&tag=YOUR_AMAZON_ID",
+      "id": "YOUR_AMAZON_ID"
+    },
+    "newegg": {
+      "search_pattern": "https://www.newegg.com/p/pl?d={SEARCH_TERM}&cm_mmc=afc-_-YOUR_NEWEGG_ID",
+      "id": "YOUR_NEWEGG_ID"
+    },
+    "bestbuy": {
+      "search_pattern": "https://www.bestbuy.com/site/searchpage.jsp?st={SEARCH_TERM}&ref=affiliate&cmp=YOUR_BESTBUY_ID",
+      "id": "YOUR_BESTBUY_ID"
+    }
+  },
+  "stores": {
+    "amazon": {
+      "displayName": "Amazon",
+      "logo": ""
+    },
+    "newegg": {
+      "displayName": "Newegg",
+      "logo": ""
+    },
+    "bestbuy": {
+      "displayName": "Best Buy",
+      "logo": ""
+    }
+  },
+  "apiKeys": {
+    "openai": "YOUR_OPENAI_API_KEY",
+    "anthropic": "YOUR_ANTHROPIC_API_KEY",
+    "bestbuy": "YOUR_BESTBUY_API_KEY"
+  },
+  "features": {
+    "enablePriceAPIs": true,
+    "enableScraping": false,
+    "cacheTTLHours": 24
+  },
+  "pricing": {
+    "enableAdapters": {
+      "amazon": true,
+      "newegg": true,
+      "microCenter": true,
+      "bh": true,
+      "asus": true,
+      "msi": true,
+      "gigabyte": true,
+      "evga": true,
+      "dell": true,
+      "ebay": true,
+      "amazonRenewed": true
+    }
+  }
+}

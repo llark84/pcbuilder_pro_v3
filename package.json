@@ -1,0 +1,18 @@
+{
+  "name": "pcbuilder-pro-v3",
+  "version": "3.0.1",
+  "description": "Trust-first PC Builder with hybrid affiliate, accessories, AI hooks, price fetcher scaffolding, and v3 UX/monetization optimizations",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "prices:once": "node scripts/priceUpdater.js"
+  },
+  "dependencies": {
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "node-fetch": "^3.3.2",
+    "stripe": "^14.0.0"
+  }
+}

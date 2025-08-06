@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: pcbuilder-pro-v3
+    env: node
+    plan: free
+    buildCommand: "npm install"
+    startCommand: "npm start"
+    autoDeploy: true
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: USE_ADAPTERS
+        value: "false"

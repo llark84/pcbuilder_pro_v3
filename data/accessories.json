@@ -1,0 +1,77 @@
+{
+  "bundles": [
+    {
+      "key": "starter_kit_basic",
+      "name": "PC Builder Starter Kit (Basic)",
+      "items_included": [
+        "thermal_paste",
+        "zip_ties",
+        "toolkit"
+      ],
+      "store": "amazon",
+      "search_term": "PC build starter kit thermal paste zip ties screwdriver",
+      "direct_affiliate_url": "",
+      "price": 34.99,
+      "msrp": 39.99,
+      "category": "bundle",
+      "tier": "mid"
+    }
+  ],
+  "items": [
+    {
+      "key": "thermal_paste",
+      "name": "Arctic MX-6 Thermal Paste",
+      "category": "consumable",
+      "store": "amazon",
+      "search_term": "Arctic MX-6 Thermal Paste",
+      "direct_affiliate_url": "",
+      "price": 7.99,
+      "msrp": 9.99,
+      "tier": "mid"
+    },
+    {
+      "key": "zip_ties",
+      "name": "100-pack Zip Ties (Black)",
+      "category": "consumable",
+      "store": "amazon",
+      "search_term": "zip ties 100 pack black 8 inch",
+      "direct_affiliate_url": "",
+      "price": 6.99,
+      "msrp": 7.99,
+      "tier": "mid"
+    },
+    {
+      "key": "toolkit",
+      "name": "Precision Screwdriver Set (Magnetic)",
+      "category": "tool",
+      "store": "amazon",
+      "search_term": "precision screwdriver set magnetic pc",
+      "direct_affiliate_url": "",
+      "price": 19.99,
+      "msrp": 24.99,
+      "tier": "mid"
+    },
+    {
+      "key": "fan_hub",
+      "name": "PWM Fan Hub (10-Port)",
+      "category": "accessory",
+      "store": "amazon",
+      "search_term": "PWM fan hub 10 port",
+      "direct_affiliate_url": "",
+      "price": 14.99,
+      "msrp": 18.99,
+      "tier": "mid"
+    },
+    {
+      "key": "fan_120_pack",
+      "name": "120mm Case Fan 2-Pack (Quiet)",
+      "category": "accessory",
+      "store": "amazon",
+      "search_term": "120mm case fan quiet 2 pack",
+      "direct_affiliate_url": "",
+      "price": 17.99,
+      "msrp": 19.99,
+      "tier": "mid"
+    }
+  ]
+}

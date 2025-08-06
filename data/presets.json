@@ -1,0 +1,42 @@
+[
+  {
+    "id": "gaming_1080p",
+    "name": "Gaming 1080p (High)",
+    "targetRes": "1080p",
+    "targetFPS": "60\u2013120",
+    "gpuTier": "mid",
+    "cpuTier": "mid",
+    "minBudget": 800,
+    "maxBudget": 1400
+  },
+  {
+    "id": "gaming_1440p",
+    "name": "Gaming 1440p (High/Ultra)",
+    "targetRes": "1440p",
+    "targetFPS": "60\u2013120",
+    "gpuTier": "upper",
+    "cpuTier": "upper",
+    "minBudget": 1200,
+    "maxBudget": 2500
+  },
+  {
+    "id": "quiet_sff",
+    "name": "Quiet Small Form Factor (SFF)",
+    "targetRes": "1080p/1440p",
+    "targetFPS": "60\u2013100",
+    "gpuTier": "mid",
+    "cpuTier": "mid",
+    "minBudget": 1200,
+    "maxBudget": 2500
+  },
+  {
+    "id": "creator_editing",
+    "name": "Creator / Video Editing",
+    "targetRes": "Timeline/4K",
+    "targetFPS": "N/A",
+    "gpuTier": "upper",
+    "cpuTier": "upper",
+    "minBudget": 1500,
+    "maxBudget": 3000
+  }
+]

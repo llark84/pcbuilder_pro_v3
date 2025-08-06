@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PC Builder Pro — Trust-First</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
+  <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+
+  <script>
+    (function(){
+      function load(src, attrs={}){
+        var s=document.createElement('script'); s.async=true; s.src=src;
+        Object.keys(attrs).forEach(k=> s.setAttribute(k, attrs[k]));
+        document.head.appendChild(s);
+      }
+      var GA = localStorage.getItem('GA_ID');
+      if(GA){
+        // GA4
+        load('https://www.googletagmanager.com/gtag/js?id='+GA);
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        window.gtag = gtag;
+        gtag('js', new Date()); gtag('config', GA);
+      }
+      var PL = localStorage.getItem('PL_DOMAIN');
+      if(PL){
+        load('https://plausible.io/js/script.js', {'data-domain': PL});
+      }
+    })();
+  </script>
+
+</head>
+<body class="bg-slate-50 text-slate-900">
+  <div class="max-w-5xl mx-auto px-4 py-3 flex items-center justify-between"><div class="text-sm text-gray-600 dark:text-gray-300">PC Builder Pro v3</div><button id="theme-toggle" onclick="toggleDarkMode()" class="text-xs border px-3 py-1 rounded">Dark Mode</button></div>
+<div id="root" class="max-w-6xl mx-auto p-4"></div>
+  <script src="/app.js"></script>
+  <script src="./app.fixed.js"></script>
+</body>
+</html>
